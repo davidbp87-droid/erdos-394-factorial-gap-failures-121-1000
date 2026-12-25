@@ -26,8 +26,13 @@ the search below reached j ≤ 17 with S_j(n) > 5,000,000 (notation
 below) without finding a failure, and we do not claim they are good.
 
 Together with the previously published complete list for n ≤ 120
-(good exactly for n = 3, 4, 5, 7, 9, 10, 11, 12, 13, 43), this extends
+(good exactly for n = 3, 4, 5, 7, 9, 10, 11, 12, 13, 43), this gives
 certified failure data to n ≤ 1000, with the 45 exceptions above.
+**Correction (25 Dec 2026, reviewer):** Zenodo record 25603221 already
+gives failures for n ≤ 3000 apart from 15 values, so this package
+does **not** extend the known certified failure data; it is subsumed
+by that record and stands only as an independent set of certificates
+for 121 ≤ n ≤ 1000.
 
 ## Method and certificates
 
@@ -66,7 +71,10 @@ formula and failure density ≥ 29/240; Strach (Zenodo 25571709,
 2026-12-23) gives failure density > 0.4922 by residue counting and
 recomputes n = 43.  No extension of the explicit list beyond n = 120
 was found in these sources or in web search on 2026-12-25.  This is a
-bounded search, not a proof of absence.  The main #394 average-order
+bounded search, not a proof of absence. **Correction:** that search
+missed Zenodo record 25603221, which already gives failures for
+n ≤ 3000 apart from 15 values; the novelty/extension claim is
+withdrawn.  The main #394 average-order
 questions are separate; a claimed proof of those (Star Fleet Math,
 December 2026) does not address the factorial-gap variant, which
 remains open in all sources checked.
